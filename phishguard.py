@@ -41,10 +41,6 @@ print("File Created.")
 path = kagglehub.dataset_download("taruntiwarihp/phishing-site-urls")
 print("Path to dataset files:", path)
 
-kaggle_dict = {
-    "username": "nithinmanit",
-    "key": "KGAT_1d2baca2e39f31924ca13989b6f46893"
-}
 
 with open("kaggle.json", "w") as f:
     json.dump(kaggle_dict, f)
